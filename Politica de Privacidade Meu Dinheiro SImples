@@ -1,51 +1,50 @@
-Política de Privacidade – Meu Dinheiro Simples
+# Política de Privacidade – Meu Dinheiro Simples
 
-Última atualização: 29/12/2025
+**Última atualização:** 25 de Janeiro de 2026
 
-O aplicativo Meu Dinheiro Simples respeita a privacidade dos seus utilizadores e foi desenvolvido para funcionar sem recolher ou partilhar dados pessoais.
+A **EMX Systems** desenvolveu o aplicativo **Meu Dinheiro Simples** como um serviço comercial. Esta página informa os visitantes e utilizadores sobre as nossas políticas de recolha, uso e divulgação de informações pessoais caso decidam usar o nosso Serviço.
 
-📌 Coleta de dados
+Ao optar por usar o nosso Serviço, concorda com a recolha e uso de informações relacionadas com esta política.
 
-O Meu Dinheiro Simples não recolhe dados pessoais dos utilizadores.
+## 1. Recolha e Uso de Informações
 
-Não recolhe nome, e-mail ou informações de contacto
+Para garantir a funcionalidade correta da licença de uso e a segurança do aplicativo, somos obrigados a recolher informações técnicas específicas do seu dispositivo.
 
-Não recolhe dados bancários ou financeiros reais
+### Identificador do Dispositivo (Device ID)
+Recolhemos um identificador único do seu dispositivo para fins estritos de **verificação de licença e período de testes (trial)**.
+* Este identificador é enviado de forma segura (HTTPS) para os nossos servidores de validação.
+* **Finalidade:** Validar se o utilizador possui uma licença ativa ou se está dentro do período de avaliação gratuita.
+* **Armazenamento:** O ID é retido na nossa base de dados segura para prevenir fraudes e controlar o tempo de expiração da licença.
 
-Não recolhe localização
+## 2. Dados Financeiros e Pessoais
 
-Não utiliza cookies ou tecnologias de rastreamento
+Respeitamos a sua privacidade financeira e a segurança dos seus dados pessoais.
 
-💾 Armazenamento de dados
+* **Dados Financeiros Locais:** Todas as informações sobre as suas receitas, despesas, saldos e contas a pagar são armazenadas **exclusivamente na memória interna do seu dispositivo**.
+* **Sem Acesso Remoto aos Dados Financeiros:** Nós **não** temos acesso, não visualizamos, não enviamos e não armazenamos os seus registos financeiros ou bancários nos nossos servidores.
+* **Dados de Contacto:** O aplicativo não solicita nem recolhe o seu nome, e-mail, número de telefone ou lista de contactos.
+* **Geolocalização:** O aplicativo não recolhe dados precisos da sua localização (GPS).
 
-Todos os dados inseridos no aplicativo (como receitas e despesas) são armazenados localmente no dispositivo do utilizador.
+## 3. Segurança
 
-Esses dados:
+Valorizamos a sua confiança. Utilizamos protocolos de segurança padrão (HTTPS) para a comunicação estritamente necessária entre o aplicativo e o nosso servidor de licenças. No entanto, lembre-se que nenhum método de transmissão pela internet ou armazenamento eletrónico é 100% seguro.
 
-Não são enviados para servidores externos
+## 4. Publicidade
 
-Não são partilhados com terceiros
+O aplicativo não exibe anúncios de terceiros e não utiliza identificadores de publicidade para rastreamento.
 
-Permanecem sob total controlo do utilizador
+## 5. Permissões do Aplicativo
 
-🔐 Ativação do aplicativo
+O aplicativo pode solicitar as seguintes permissões:
+* **Acesso à Internet:** Exigido para comunicar com o servidor de validação de licença (Device ID).
+* **Notificações:** Utilizado para criar lembretes locais de vencimento de contas.
 
-A ativação do aplicativo é realizada através de uma chave gerada com base em identificadores técnicos do dispositivo, utilizada exclusivamente para validar a licença.
-Nenhuma informação pessoal é recolhida ou transmitida durante este processo.
+## 6. Alterações a Esta Política de Privacidade
 
-📢 Publicidade
+Podemos atualizar a nossa Política de Privacidade periodicamente. Assim, aconselhamos que reveja esta página frequentemente para quaisquer alterações. Notificaremos sobre quaisquer mudanças publicando a nova Política de Privacidade nesta página.
 
-O aplicativo não exibe anúncios.
+## 7. Contacto
 
-🔄 Partilha de dados
+Em caso de dúvidas sobre esta Política de Privacidade ou sobre as práticas deste aplicativo, entre em contacto connosco através de:
 
-O Meu Dinheiro Simples não partilha dados com terceiros.
-
-🧒 Crianças
-
-Este aplicativo não é direcionado a crianças.
-
-📧 Contacto
-
-Em caso de dúvidas sobre esta Política de Privacidade, entre em contacto através de:
-📩 meudinheirosimplesmds@gmail.com
+**E-mail:** meudinheirosimplesmds@gmail.com
